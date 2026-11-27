@@ -1,0 +1,22 @@
+{
+  "name": "seifro-browser",
+  "version": "0.1.0",
+  "description": "SEIFRO — Explore Beyond. A desktop browser foundation.",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "22.3.27",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.seifro.browser",
+    "productName": "SEIFRO",
+    "directories": { "output": "dist" },
+    "files": ["src/**/*", "package.json"],
+    "win": { "target": ["nsis", "portable"] }
+  }
+}
