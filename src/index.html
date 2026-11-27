@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <title>SEIFRO — Explore Beyond</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">S</div><div><strong>SEIFRO</strong><small>EXPLORE BEYOND</small></div></div>
+      <div class="window-actions"><span></span><span></span><span></span></div>
+    </header>
+    <nav class="tab-strip" aria-label="Tabs">
+      <div id="tabs" class="tabs"></div>
+      <button id="new-tab" class="icon-button new-tab" title="New tab" aria-label="New tab">+</button>
+    </nav>
+    <section class="toolbar">
+      <div class="nav-actions">
+        <button id="back" class="icon-button" title="Back" aria-label="Back">‹</button>
+        <button id="forward" class="icon-button" title="Forward" aria-label="Forward">›</button>
+        <button id="reload" class="icon-button" title="Reload" aria-label="Reload">↻</button>
+        <button id="home" class="icon-button" title="Home" aria-label="Home">⌂</button>
+      </div>
+      <form id="address-form" class="address-form">
+        <span class="security-icon">◈</span>
+        <input id="address" autocomplete="off" spellcheck="false" placeholder="Search or enter a website address">
+        <button type="button" id="bookmark" class="bookmark-button" title="Bookmark this page">☆</button>
+      </form>
+      <button id="menu-button" class="icon-button menu-button" title="Browser menu" aria-label="Browser menu">•••</button>
+    </section>
+    <main id="viewport" class="viewport">
+      <section id="start-page" class="start-page">
+        <div class="hero-orb"></div>
+        <div class="hero-content">
+          <div class="hero-logo">S</div>
+          <p class="eyebrow">YOUR SPACE. YOUR JOURNEY.</p>
+          <h1>Explore <span>Beyond.</span></h1>
+          <p class="subtitle">A clearer way to discover the web.</p>
+          <form id="hero-search" class="hero-search">
+            <span>⌕</span><input id="hero-input" placeholder="What would you like to explore?" autocomplete="off"><button>Go</button>
+          </form>
+          <div class="quick-links" id="quick-links">
+            <button data-url="https://www.google.com"><b>G</b><span>Google</span></button>
+            <button data-url="https://www.youtube.com"><b>▶</b><span>YouTube</span></button>
+            <button data-url="https://github.com"><b>⌘</b><span>GitHub</span></button>
+            <button data-url="https://wikipedia.org"><b>W</b><span>Wikipedia</span></button>
+          </div>
+        </div>
+        <footer>SEIFRO <span>·</span> Built to explore</footer>
+      </section>
+    </main>
+    <div id="toast" class="toast" role="status"></div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
