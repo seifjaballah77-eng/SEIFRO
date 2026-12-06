@@ -11,7 +11,7 @@
   <div class="app-shell">
     <header class="topbar">
       <div class="brand"><div class="brand-mark">S</div><div><strong>SEIFRO</strong><small>EXPLORE BEYOND</small></div></div>
-      <div class="window-actions"><span></span><span></span><span></span></div>
+      <div class="top-actions"><button id="ai-open" class="ai-button">✦ <span>SEIFRO AI</span></button><div class="window-actions"><span></span><span></span><span></span></div></div>
     </header>
     <nav class="tab-strip" aria-label="Tabs">
       <div id="tabs" class="tabs"></div>
@@ -26,7 +26,7 @@
       </div>
       <form id="address-form" class="address-form">
         <span class="security-icon">◈</span>
-        <input id="address" autocomplete="off" spellcheck="false" placeholder="Search or enter a website address">
+        <input id="address" autocomplete="off" spellcheck="false" placeholder="Search Google or enter a website address">
         <button type="button" id="bookmark" class="bookmark-button" title="Bookmark this page">☆</button>
       </form>
       <button id="menu-button" class="icon-button menu-button" title="Browser menu" aria-label="Browser menu">•••</button>
@@ -40,18 +40,32 @@
           <h1>Explore <span>Beyond.</span></h1>
           <p class="subtitle">A clearer way to discover the web.</p>
           <form id="hero-search" class="hero-search">
-            <span>⌕</span><input id="hero-input" placeholder="What would you like to explore?" autocomplete="off"><button>Go</button>
+            <span>⌕</span><input id="hero-input" placeholder="Search Google or type a website..." autocomplete="off"><button>Search</button>
           </form>
           <div class="quick-links" id="quick-links">
-            <button data-url="https://www.google.com"><b>G</b><span>Google</span></button>
+            <button data-url="https://www.google.com"><b class="google">G</b><span>Google</span></button>
             <button data-url="https://www.youtube.com"><b>▶</b><span>YouTube</span></button>
             <button data-url="https://github.com"><b>⌘</b><span>GitHub</span></button>
             <button data-url="https://wikipedia.org"><b>W</b><span>Wikipedia</span></button>
           </div>
+          <section class="apps-section">
+            <div class="section-heading"><span>YOUR SEIFRO APPS</span><small>CONNECTED SERVICES</small></div>
+            <div class="app-grid">
+              <button class="app-card" data-url="https://seifjaballah77-eng.github.io/wasel-social/"><span class="app-icon messages">◌</span><strong>SEIF Messages</strong><small>Messages & calls</small></button>
+              <button class="app-card" data-url="https://seifjaballah77-eng.github.io/seif-translation/"><span class="app-icon translate">文</span><strong>SEIF Translator</strong><small>Translate & OCR</small></button>
+              <button class="app-card" id="app-ai"><span class="app-icon assistant">✦</span><strong>SEIFRO AI</strong><small>Smart assistant</small></button>
+            </div>
+          </section>
         </div>
         <footer>SEIFRO <span>·</span> Built to explore</footer>
       </section>
     </main>
+    <aside id="ai-panel" class="ai-panel" aria-hidden="true">
+      <div class="ai-head"><div><strong>SEIFRO AI</strong><small>Your browsing companion</small></div><button id="ai-close" class="icon-button">×</button></div>
+      <div class="ai-message"><div class="ai-avatar">S</div><p>مرحباً! أنا مساعد SEIFRO. واجهة المساعد جاهزة، وسيتم تفعيل الإجابات الذكية بعد ربط خدمة الذكاء الاصطناعي الآمنة بالخادم.</p></div>
+      <div class="ai-note">AI service is not connected yet.</div>
+      <form id="ai-form" class="ai-form"><input id="ai-input" placeholder="Ask SEIFRO AI..." autocomplete="off"><button disabled title="AI connection is not configured">↑</button></form>
+    </aside>
     <div id="toast" class="toast" role="status"></div>
   </div>
   <script src="renderer.js"></script>
