@@ -1,14 +1,15 @@
 {
   "name": "seifro-browser",
-  "version": "0.1.0",
-  "description": "SEIFRO — Explore Beyond. A desktop browser foundation.",
+  "version": "0.2.0",
+  "description": "SEIFRO — Explore Beyond. A Chromium-powered browser.",
   "main": "src/main.js",
   "private": true,
   "scripts": {
     "start": "electron .",
     "dist": "electron-builder --win nsis portable --x64",
     "dist:installer": "electron-builder --win nsis --x64",
-    "dist:portable": "electron-builder --win portable --x64"
+    "dist:portable": "electron-builder --win portable --x64",
+    "preview": "npx http-server docs -p 4173 -c-1"
   },
   "devDependencies": {
     "electron": "22.3.27",
@@ -17,27 +18,12 @@
   "build": {
     "appId": "com.seifro.browser",
     "productName": "SEIFRO",
-    "directories": {
-      "output": "dist"
-    },
-    "files": [
-      "src/**/*",
-      "package.json"
-    ],
+    "directories": { "output": "dist" },
+    "files": ["src/**/*", "package.json"],
     "win": {
       "target": [
-        {
-          "target": "nsis",
-          "arch": [
-            "x64"
-          ]
-        },
-        {
-          "target": "portable",
-          "arch": [
-            "x64"
-          ]
-        }
+        { "target": "nsis", "arch": ["x64"] },
+        { "target": "portable", "arch": ["x64"] }
       ]
     },
     "nsis": {
