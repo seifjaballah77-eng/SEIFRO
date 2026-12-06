@@ -1,4 +1,4 @@
-name: Build SEIFRO for Windows
+name: Build SEIFRO for Windows 7–11
 
 on:
   workflow_dispatch:
@@ -34,7 +34,7 @@ jobs:
       - name: Upload Windows builds
         uses: actions/upload-artifact@v4
         with:
-          name: SEIFRO-Windows-x64
+          name: SEIFRO-Windows-x64-ia32
           path: |
             dist/*.exe
             dist/*.blockmap
