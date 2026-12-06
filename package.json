@@ -7,7 +7,7 @@
   "scripts": {
     "start": "electron .",
     "dist": "electron-builder --win nsis portable --x64 --ia32 --publish never",
-    "dist:installer": "electron-builder --win nsis --x64 --ia32",
+    "dist:installer": "electron-builder --win nsis --x64 --ia32 --publish never",
     "dist:portable": "electron-builder --win portable --x64 --ia32",
     "preview": "npx http-server docs -p 4173 -c-1"
   },
